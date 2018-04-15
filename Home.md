@@ -1,6 +1,8 @@
 # Drupal Lite module fork description
 
-This module is based on [Drupal Lite](https://www.drupal.org/project/lite) module.
+This module is based on [Drupal Lite](https://www.drupal.org/project/lite) module, adding more features.
+
+See https://www.drupal.org/project/lite/issues/2908427
 
 It implement the Ckeditor LoopIndex Track Changes plugin.
 
